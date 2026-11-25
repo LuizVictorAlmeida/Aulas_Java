@@ -6,7 +6,6 @@ public class Exercicio09 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        // Gera número entre 1 e 100 usando casting e operadores básicos
         int numeroSecreto = (int) (Math.random() * 100) + 1;
         int palpite;
         int tentativas = 0;

@@ -17,7 +17,6 @@ public class Exercicio04 {
             }
         }
 
-        // Um número primo possui exatamente 2 divisores (1 e ele mesmo)
         if (divisores == 2) {
             System.out.println("O número " + numero + " é primo.");
         } else {
