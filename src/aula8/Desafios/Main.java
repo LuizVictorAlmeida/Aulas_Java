@@ -128,7 +128,7 @@ public class Main {
             for (int j = 0; j < matriz[linhaEncontrada].length; j++) {
                 matriz[linhaEncontrada][j] = null;
             }
-            System.out.println("Usuário removido com sucesso!");
+            System.out.println("Usuário removido com sucesso");
         } else {
             System.out.println("Usuário com ID '" + idBusca + "' não encontrado.");
         }
